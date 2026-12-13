@@ -16,7 +16,7 @@ I’m a computer engineering student interested in applied AI, data science, and
 | Event | Result |
 | --- | --- |
 | **TESA Top Gun Rally 2026 (#20)** | **3rd overall out of 56 teams · Gold Level Award**. Team ThxBro (TGR-27) scored **86.01** on the Chumphon Robusta AIoT challenge, which covered embedded systems, edge intelligence, and agentic trading. |
-| **AI Hack Thailand** | **Finalist** with a credit default prediction project using ensemble models. |
+| **AI Hack Thailand** | **2nd place** with a credit default prediction project using ensemble models. |
 | **JUMP THAILAND Hackathon 2026** | **Semifinalist (top 30 teams)** with team โดดไปโดดมา; received an individual semifinalist e-certificate. |
 | **DOH Innovation Hack 2026** | **Semifinalist (top 20 teams)** with team กากากา in the Driving the Future of Highways challenge. |
 | **Beyond The Screen Season 2** | **Certificate of Participation, University Track**. Team Black Sheep submitted a pitch deck for the qualifying round. |
