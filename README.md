@@ -1,4 +1,4 @@
-# Hi, I’m Ae
+# Hi, I’m Aek
 
 I’m a computer engineering student interested in applied AI, data science, and web development. I use this space to share team projects and coursework you can explore.
 
